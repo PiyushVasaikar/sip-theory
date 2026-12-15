@@ -11,10 +11,25 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-      #MainMenu, header, footer, [data-testid="stToolbar"], [data-testid="stDecoration"], [data-testid="stStatusWidget"] {
+      #MainMenu, header, footer,
+      [data-testid="stHeader"],
+      [data-testid="stToolbar"],
+      [data-testid="stToolbarActions"],
+      [data-testid="stAppDeployButton"],
+      [data-testid="stDeployButton"],
+      [data-testid="stMainMenu"],
+      [data-testid="stDecoration"],
+      [data-testid="stStatusWidget"] {
         display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
       }
-      .block-container, [data-testid="stAppViewContainer"], [data-testid="stMain"], section.main {
+      html, body, .stApp, .block-container,
+      [data-testid="stAppViewContainer"],
+      [data-testid="stMain"],
+      section.main {
+        background: #122113 !important;
         padding: 0 !important;
         margin: 0 !important;
         max-width: 100vw !important;
@@ -28,7 +43,7 @@ st.markdown(
         border: none !important;
         margin: 0 !important;
         padding: 0 !important;
-        z-index: 99999 !important;
+        z-index: 2147483647 !important;
       }
     </style>
     """,
