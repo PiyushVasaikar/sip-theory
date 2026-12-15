@@ -1,0 +1,7 @@
+node_modules/
+dist/
+raw_assets/
+.venv/
+__pycache__/
+*.tsbuildinfo
+.DS_Store
